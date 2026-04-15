@@ -99,7 +99,7 @@ Hi My name is Xiaolei, Zhu. A dynamic lead expert with 10+ years of experience i
 ------
 #### 🔭 Professional Strengthens & Skills:     
 
-[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,nodejs,nextjs,npm,flask,anaconda,pytorch,py,R,java,matlab,docker,kubernetes,linux,postgres,mongodb,redis,obsidian,fastapi,cloudflare&perline=12)](https://skillicons.dev)   
+[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,nodejs,nextjs,npm,flask,anaconda,pytorch,py,r,ts,java,matlab,docker,kubernetes,linux,postgres,sqlite,mongodb,redis,obsidian,fastapi,cloudflare&perline=13)](https://skillicons.dev)   
 > Expertise in medical physics, biomedical engineering, including **MR Physics & Molecular imaging**, skilled at *MR sequence application & development*, *medical imaging post process* & *data analysis*, software development skills including  **Data Science & AI:** AI Algorithms, Machine Learning, Deep Learning, CNN/FACN, MONAI, LLM, RAG, LangChain, **full stack programme on *R*, *Python*, *Matlab*, *SQL* and containerized technologies by leveraging cloud computing & data lake into ,etc**; **Well-trained scientific writer & researcher** with rich *scientific research experiences, publications, patents & code projects as listed below 
 
 > Marketing research & figure analysis by **data sciences insights**;  marketing strategies & product roadmap designing and development,based on **business-driven thinking & customer oriented perspective**  
