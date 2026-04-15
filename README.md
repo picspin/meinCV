@@ -10,6 +10,10 @@ CURRICULUM VITAE
 - _Tel.#:                   +49 15203046915(DE); +86 18607106505(CN)_
 
 ------
+#### &#x1C1D; SUMMARY
+Hi My name is Xiaolei, Zhu. A dynamic lead expert with 10+ years of experience in product marketing, portfolio management, and digital healthcare solutions within the medical imaging and high-tech medical industry. Expertise in driving product lifecycle from market requirement analysis to localization design, strategic marketing, and post-launch optimization in global, APAC, and China markets. Proven track record in launching AI-driven medical imaging solutions, including oncology applications for liver cancer and gliomas, while building competitive product offerings and business cases. Strong business acumen in clinical needs analysis, technology trends in Molecular Imaging, MR-RT-related imaging, and data-driven innovation using AI, cloud solutions, and virtualization software. Excelled in cross-functional collaboration to educate stakeholders, generate market demand, and maximize sales through customer segmentation, value propositions, and sales collateral. Committed to localizing cutting-edge solutions for the China market to advance oncology care.
+[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,flutter,anaconda,pytorch,py&perline=3)](https://skillicons.dev) 
+------
 
 #### &#x1F393; EDUCATION BACKGROUND 
 
