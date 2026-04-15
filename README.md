@@ -11,8 +11,8 @@ CURRICULUM VITAE
 
 ------
 #### &#x1C1D; SUMMARY
-Hi My name is Xiaolei, Zhu. A dynamic lead expert with 10+ years of experience in product marketing, portfolio management, and digital healthcare solutions within the medical imaging and high-tech medical industry. Expertise in driving product lifecycle from market requirement analysis to localization design, strategic marketing, and post-launch optimization in global, APAC, and China markets. Proven track record in launching AI-driven medical imaging solutions, including oncology applications for liver cancer and gliomas, while building competitive product offerings and business cases. Strong business acumen in clinical needs analysis, technology trends in Molecular Imaging, MR-RT-related imaging, and data-driven innovation using AI, cloud solutions, and virtualization software. Excelled in cross-functional collaboration to educate stakeholders, generate market demand, and maximize sales through customer segmentation, value propositions, and sales collateral. Committed to localizing cutting-edge solutions for the China market to advance oncology care.
-[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,flutter,anaconda,pytorch,py&perline=3)](https://skillicons.dev) 
+Hi My name is Xiaolei, Zhu. A dynamic lead expert with 10+ years of experience in product marketing, portfolio management, and digital healthcare solutions within the medical imaging and high-tech medical industry. Expertise in driving product lifecycle from market requirement analysis to localization design, strategic marketing, and post-launch optimization in global, APAC, and China markets. Proven track record in launching AI-driven medical imaging solutions, including oncology applications for liver cancer and gliomas, while building competitive product offerings and business cases. Strong business acumen in clinical needs analysis, technology trends in Molecular Imaging, MR-RT-related imaging, and data-driven innovation using AI, cloud solutions, and virtualization software. Excelled in cross-functional collaboration to educate stakeholders, generate market demand, and maximize sales through customer segmentation, value propositions, and sales collateral. Committed to localizing cutting-edge solutions for the China market to advance oncology care.  
+
 ------
 
 #### &#x1F393; EDUCATION BACKGROUND 
@@ -98,6 +98,8 @@ Hi My name is Xiaolei, Zhu. A dynamic lead expert with 10+ years of experience i
   | fellow         |   Chinese Society of Imaging Technology   | 2017-2020 |    
 ------
 #### 🔭 Professional Strengthens & Skills:     
+
+[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,nodejs,next.js,flask,anaconda,pytorch,py,R,matlab,docker,kubernetes,linux,postgres,mongodb,redis,obsidian,cloudflare&perline=2)](https://skillicons.dev)   
 > Expertise in medical physics, biomedical engineering, including **MR Physics & Molecular imaging**, skilled at *MR sequence application & development*, *medical imaging post process* & *data analysis*, software development skills including  **Data Science & AI:** AI Algorithms, Machine Learning, Deep Learning, CNN/FACN, MONAI, LLM, RAG, LangChain, **full stack programme on *R*, *Python*, *Matlab*, *SQL* and containerized technologies by leveraging cloud computing & data lake into ,etc**; **Well-trained scientific writer & researcher** with rich *scientific research experiences, publications, patents & code projects as listed below 
 
 > Marketing research & figure analysis by **data sciences insights**;  marketing strategies & product roadmap designing and development,based on **business-driven thinking & customer oriented perspective**  
